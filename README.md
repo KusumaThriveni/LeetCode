@@ -17,6 +17,7 @@ Collection of my Leetcode problem solutions written in C++.
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [3151-special-array-i](https://github.com/KusumaThriveni/LeetCode/tree/main/3151-special-array-i/) | Easy |
 | [3232-find-if-digit-game-can-be-won](https://github.com/KusumaThriveni/LeetCode/tree/main/3232-find-if-digit-game-can-be-won/) | Easy |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/KusumaThriveni/LeetCode/tree/main/3432-count-partitions-with-even-sum-difference/) | Easy |
 ## Prefix Sum
