@@ -14,6 +14,7 @@ Collection of my Leetcode problem solutions written in C++.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0168-excel-sheet-column-title](https://github.com/KusumaThriveni/LeetCode/tree/main/0168-excel-sheet-column-title/) | Easy |
+| [0771-jewels-and-stones](https://github.com/KusumaThriveni/LeetCode/tree/main/0771-jewels-and-stones/) | Easy |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/KusumaThriveni/LeetCode/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
 ## Array
 | Problem Name | Difficulty |
@@ -32,6 +33,7 @@ Collection of my Leetcode problem solutions written in C++.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/KusumaThriveni/LeetCode/tree/main/0349-intersection-of-two-arrays/) | Easy |
+| [0771-jewels-and-stones](https://github.com/KusumaThriveni/LeetCode/tree/main/0771-jewels-and-stones/) | Easy |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/KusumaThriveni/LeetCode/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
