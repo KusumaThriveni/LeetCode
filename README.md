@@ -19,6 +19,7 @@ Collection of my Leetcode problem solutions written in C++.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/KusumaThriveni/LeetCode/tree/main/0349-intersection-of-two-arrays/) | Easy |
+| [1920-build-array-from-permutation](https://github.com/KusumaThriveni/LeetCode/tree/main/1920-build-array-from-permutation/) | Easy |
 | [3151-special-array-i](https://github.com/KusumaThriveni/LeetCode/tree/main/3151-special-array-i/) | Easy |
 | [3232-find-if-digit-game-can-be-won](https://github.com/KusumaThriveni/LeetCode/tree/main/3232-find-if-digit-game-can-be-won/) | Easy |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/KusumaThriveni/LeetCode/tree/main/3264-final-array-state-after-k-multiplication-operations-i/) | Easy |
@@ -55,5 +56,6 @@ Collection of my Leetcode problem solutions written in C++.
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1920-build-array-from-permutation](https://github.com/KusumaThriveni/LeetCode/tree/main/1920-build-array-from-permutation/) | Easy |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/KusumaThriveni/LeetCode/tree/main/3264-final-array-state-after-k-multiplication-operations-i/) | Easy |
 <!---LeetCode Topics End-->
